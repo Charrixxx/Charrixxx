@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Hola, soy Charrixxx</h1>
 
-<!--
-**Charrixxx/Charrixxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://media1.tenor.com/m/oKwSaa-0x0oAAAAC/bart-simpson-the-simpsons.gif" alt="Bartsss" width="400" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  Desarrollador de software.<br />
+  Actualmente aprendiendo y construyendo. <br/>
+  Aprendiz SENA <3
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,python,flutter,java,php,html,css,git,docker,postgres,mysql" alt="Stack tecnológico" />
+</p>
