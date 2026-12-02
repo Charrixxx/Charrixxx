@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy Charrixxx</h1>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/oKwSaa-0x0oAAAAC/bart-simpson-the-simpsons.gif" alt="Bartsss" width="400" />
+  <img src="https://media1.tenor.com/m/oKwSaa-0x0oAAAAC/bart-simpson-the-simpsons.gif" alt="Bartsss" width="200" />
 </p>
 
 <p align="center">
